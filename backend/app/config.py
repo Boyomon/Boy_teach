@@ -5,6 +5,6 @@ class Settings(BaseSettings):
     jwt_expire_minutes: int = 10080
     openai_api_key: str = ""
     ai_model: str = "gpt-4.1-mini"
-    frontend_origin: str = "C:\Users\Hp\Desktop"
+    frontend_origin: str = "*"
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 settings = Settings()
